@@ -1,0 +1,352 @@
+<!DOCTYPE html> <!-- Standard HTML5-->
+<html lang="it"> <!--Elemento principale della pagina; l'attributo lang indica la lingua italiana-->
+<head> <!--apertura col tag head della sezione che contiene le informazioni strutturali e descrittive della 
+        pagina che non vengono mostrate direttamente all’utente-->
+    <meta charset="UTF-8"> <!--codifica UTF-8 per visualizzare correttamente lettere e caratteri speciali-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- adattamento smartphone -->
+    <title>APOT</title> <!--Titolo pagina web visualizzato da browser -->
+    <link rel="stylesheet" href="style.css"> <!--colleghiamo la struttura di html al foglio css -->
+</head>  <!-- chiusura tag head -->
+
+<body> <!-- Apertura body in cui racchiudiamo i contenuti dell'intera pagina-->
+
+    <nav class="navbar"> <!-- Barra di navigazione principale della pagina -->
+
+        <div class="nav-container"> <!--contenitore nella parte superiore che contiene il logo, il menu e il pulsante hamburge-->
+
+            <!--posizionamento del logo di APOT nella barra di navigazione -->
+            <img
+                class="nav-logo"
+                src="immagini/apot_bozza_4xheader.png"
+                alt="Logo APOT">
+            <ul class="nav-menu"> <!--elenco delle voci del menu di navigazione -->
+                <!--Utilizziamo il tag li per elencare la lista delle voci nel menu ribbon bar-->
+                <li>
+                    <a href="#chi-siamo">Chi è APOT</a> <!--collegamento alla sezione dedicata alla presentazione di APOT-->
+                </li>
+                <li>
+                    <a href="#bilancio">Bilancio 2023</a> <!--collegamento alla sezione dedicata al Bilancio 2023 esaminato per la realizzazione del pw-->
+                </li>
+                <li>
+                    <a href="#attivita">Attività sostenibili</a> <!--collegamento alla sezione delle attività sostenibili-->
+                </li>
+                <li>
+                    <a href="#download">Bilanci disponibili</a> <!-- collegamento interno alla sezione dei Bilanci disponibili-->
+                </li>
+            </ul>
+
+            <!--button hamburger per aprire il menu sugli smartphone -->
+            <button
+                class="hamburger"
+                id="hamburger"
+                aria-label="Apri il menu">
+                <!--le 3 linee che usiamo per l'icona del menu hamburger quando la visualizzazione è da uno smartphone-->
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </nav> <!--chiudiamo il blocco nav e finiamo con la gestione della ribbon bar-->
+
+    
+    <header> <!--Apertura dell'intestazione principale con titolo e descrizione introduttiva dell'azienda e le sue attività-->
+        <h1>APOT e la sostenibilità nella frutticoltura trentina</h1> <!--Titolo generale della pagina-->
+        <!--piccola descrizione del contenuto del sito nel tag p che usiamo per i paragrafi di testo--> 
+        <p>
+            Qui riassumiamo tutte le attività dedicate alla sostenibilità di APOT
+        </p>
+    </header>
+
+
+    <section class="info-section"> <!--Sezione contenente le le info-card sintetiche relative ad APOT-->
+        
+        <div class="info-card"> <!--scheda dedicata al settore di attività -->
+            <h3>Settore</h3>
+            <p>Produzione ortofrutticola</p>
+        </div>
+
+       
+        <div class="info-card">  <!--scheda per indicare il territorio di riferimento-->
+            <h3>Territorio</h3>
+            <p>Provincia Autonoma di Trento</p>
+        </div>
+
+    
+        <div class="info-card"> <!-- scheda dedicata al focus dell'organizzazione-->
+            <h3>Focus</h3>
+            <p>Sostenibilità e innovazione agricola</p>
+        </div>
+
+    </section>
+
+     <!--Introduzione del contenitore principale rcchiuso nel MAIN che sintetizza i contenuti della pagina-->
+    <main>
+
+        <!--Apertura Sezione dedicata alla descrizione più dettagliata di APOT-->
+        <section id="chi-siamo" class="text-section"> <!--Leghiamo l'ID alla classe-->
+    
+            <h2>Chi è APOT?</h2> <!--Titolo della sezione -->
+
+            <!--Primo mini-paragrafo descrittivo dell'organizzazione , rcchiuso sempre nel tag P perché si tratta di un paragrafo di 
+            testo semplice-->
+            <p>
+                <strong>APOT</strong>, Associazione Produttori Ortofrutticoli Trentini,
+                rappresenta il sistema ortofrutticolo della Provincia Autonoma di Trento
+                e svolge un ruolo di coordinamento e valorizzazione della produzione
+                frutticola del territorio.
+            </p>
+
+            <!--Secondo paragrafo dedicato alle attività svolte da APOT-->
+            <p>
+                L'organizzazione opera a supporto dei produttori e promuove modelli
+                agricoli orientati alla qualità, alla sostenibilità e alla tutela
+                delle risorse naturali. Attraverso attività di ricerca, innovazione,
+                formazione e comunicazione, APOT contribuisce allo sviluppo di una
+                filiera ortofrutticola competitiva e responsabile.
+            </p>
+
+            <!--Terzo paragrafo dedicato all'importanza della sostenibilità-->
+            <p>
+                La sostenibilità rappresenta uno degli elementi centrali della sua
+                attività, con particolare attenzione alla salvaguardia del paesaggio
+                trentino, alla riduzione dell'impatto ambientale e alla valorizzazione
+                delle comunità locali.
+            </p>
+
+        </section> <!-- chiusura sezione-->
+
+        <!-- Apertura di una nuova sezione  dedicata ai principali valori di APOT racchiusi in 3 card-->
+        <section class="values-section">
+
+            <h2>I valori di APOT</h2> <!--titolo della sezione -->
+            <div class="values-container"> <!--contenitore delle card relative ai valori -->
+                <div class="value-card"> <!--card qualità-->
+                    <h3>Qualità</h3>
+                    <p>
+                        APOT promuove elevati standard di qualità e sicurezza
+                        lungo l'intera filiera ortofrutticola.
+                    </p>
+                </div>
+                <div class="value-card"> <!--card sostenibilità-->
+                    <h3>Sostenibilità</h3>
+                    <p>
+                        L'organizzazione sostiene pratiche agricole attente
+                        all'ambiente e all'utilizzo responsabile delle risorse.
+                    </p>
+                </div>
+                <div class="value-card"> <!--card territorio -->
+                    <h3>Territorio</h3>
+                    <p>
+                        APOT valorizza il legame con il territorio trentino,
+                        i produttori locali e le comunità coinvolte.
+                    </p>
+                </div>
+            </div> <!--chiusura del contenitore che contiene le 3 card-->
+
+        </section> <!--chiusura della sezione dei valori-->
+      
+          <!--Sezione dedicata alla presentazione del Bilancio di Sostenibilità 2023-->
+        <section id="bilancio" class="text-section">  <!--leghiamo gli ID per spostarci sulla sezione al momento del click sulla voce nel menu-->
+
+            <h2>Il Bilancio di Sostenibilità 2023</h2> <!--Titolo della sezione del bilancio-->
+
+            <!--Descrizione della funzione del Bilancio di Sostenibilità-->
+            <p>
+                Il Bilancio di Sostenibilità 2023 rappresenta il principale strumento
+                attraverso cui APOT comunica agli stakeholder i risultati ottenuti
+                in ambito ambientale, sociale ed economico.
+            </p>
+
+            <!--sintesi dei principali temi affrontati nel report e approfondimento sugli obiettivi della filiera sostenibile -->
+            <p>
+                Il report evidenzia l'impegno verso la produzione integrata e biologica,
+                la tutela delle risorse naturali, il miglioramento dell'efficienza
+                produttiva e la valorizzazione del territorio trentino.
+            </p>
+            <p>
+                Particolare attenzione è dedicata alla qualità delle produzioni,
+                alla sostenibilità della filiera e al supporto dei produttori locali,
+                elementi considerati fondamentali per lo sviluppo del sistema
+                ortofrutticolo trentino.
+            </p>
+
+        </section> <!--chiusura della sezione del bilancio-->
+
+        <!--Apertura sezione contenente le principali attività sostenibili di APOT con le 6 card descrittive-->
+        <section id="attivita" class="esg-section"> <!-- leghiamo gli ID sempre per spostarci sulla sezione al momento del click sulla voce nel menu -->
+
+            <h2 class="cards-title"> <!--titolo della sezione delle attività sostenibili -->
+                Le attività sostenibili di APOT
+            </h2>
+
+            <!--Contenitore flessibile che raccoglie tutte le card ESG -->
+            <div class="cards-container">
+                <div class="card">  <!--Card Ambiente e biodiversità -->
+
+                    <h3>Ambiente e biodiversità</h3>
+                    <p>
+                        APOT promuove pratiche agricole orientate alla tutela della biodiversità,
+                        del suolo e del paesaggio trentino. Il progetto comprende il monitoraggio
+                        della biodiversità dei terreni agricoli e la protezione degli ecosistemi.
+                    </p>
+                    <ul class="initiatives-list"> <!--lista delle iniziative ambientali-->
+                        <li>Monitoraggio della biodiversità del suolo</li>
+                        <li>Valutazione della qualità biologica dei terreni</li>
+                        <li>Tutela degli insetti impollinatori</li>
+                    </ul>
+                </div> <!--chiusura della card Ambiente e biodiversità-->
+
+                <div class="card">  <!--card Acqua edenergia-->
+
+                    <h3>Acqua ed energia</h3>
+                    <p>
+                        APOT promuove un utilizzo responsabile delle risorse naturali attraverso sistemi di irrigazione efficienti e una gestione
+                        attenta dell'acqua. 
+                        L'organizzazione utilizza energia proveniente da fonti rinnovabili e sviluppa iniziative finalizzate alla 
+                        riduzione delle emissioni di gas serra e al miglioramento dell'efficienza energetica.
+                    </p>
+                    <ul class="initiatives-list"> <!--lista delle iniziative sulle risorse ambientali-->
+                        <li>Gestione sostenibile della risorsa idrica</li>
+                        <li>Utilizzo prevalente di energia rinnovabile</li>
+                        <li>Monitoraggio dell'impronta carbonica</li>
+                    </ul>
+
+                </div> <!--chiusura della card Acqua ed energia-->
+
+                <div class="card"> <!--Card produzione responsabile-->
+                    <h3>Produzione responsabile</h3>
+                    <p>
+                        APOT favorisce una produzione agricola responsabile attraverso la diffusione della produzione integrata e biologica, 
+                        la riduzione dell'utilizzo degli agrofarmaci e l'introduzione di tecniche innovative per la difesa delle colture.
+                        L'intero processo produttivo è accompagnato da controlli di qualità e sistemi di certificazione finalizzati a 
+                        garantire sicurezza alimentare e sostenibilità della filiera.
+                    </p>
+                    <ul class="initiatives-list">   <!--lista delle iniziative dedicate alla qualità e alla sicurezza -->
+                        <li>Produzione integrata e biologica</li>
+                        <li>Riduzione e controllo degli agrofarmaci</li>
+                        <li>Verifica e taratura degli atomizzatori</li>
+                    </ul>
+                </div> <!--chiusura della card produzione-->
+
+                <div class="card"> <!--Card  persone e territorio-->
+
+                    <h3>Persone e territorio</h3>
+                    <p>
+                        La sostenibilità di APOT coinvolge non solo l'ambiente ma anche le persone.
+                        L'associazione investe nella formazione dei produttori, nella sicurezza dei lavoratori,
+                        nella valorizzazione del territorio e nella collaborazione con enti di ricerca e istituzioni locali,
+                        favorendo uno sviluppo economico e sociale sostenibile per la comunità trentina.
+                    </p>
+                    <ul class="initiatives-list"> <!--lista delle iniziative sociali e territoriali -->
+
+                        <li>Formazione e sicurezza sul lavoro</li>
+                        <li>Attenzione al lavoro stagionale</li>
+                        <li>Valorizzazione dei produttori e dei fornitori locali</li>
+                    </ul>
+
+                </div> <!--chiusura della card persone e territorio-->
+
+                <div class="card"> <!--Card ricerca e innovazione -->
+                    <h3>Ricerca e innovazione</h3>
+                    <p>
+                        APOT collabora con enti pubblici e istituti di ricerca per sviluppare
+                        soluzioni innovative applicate alla frutticoltura, migliorando la
+                        sostenibilità ambientale, la qualità delle produzioni e l'efficienza
+                        dei processi agricoli.
+                    </p>
+                    <ul class="initiatives-list"> <!--lista delle principali attività di ricerca -->
+                        <li>Collaborazione con la Fondazione Edmund Mach (FEM) che è un ente di riferimento della Provincia autonoma di Trento, 
+                            impegnato nelle attività di istruzione, ricerca scientifica e trasferimento tecnologico nei settori agricolo, 
+                            agroalimentare e ambientale.</li>
+                        <li>Sperimentazione di tecniche agricole sostenibili</li>
+                        <li>Ricerca su biodiversità, energia e impatto carbonico</li>
+                    </ul>
+                </div> <!--chiusura della card ricerca e innovazione-->
+
+                <div class="card"> <!--Card sviluppo economico locale-->
+                    <h3>Economia locale e filiera</h3>
+                    <p>
+                        APOT contribuisce allo sviluppo economico del territorio attraverso
+                        il sostegno ai produttori associati, la collaborazione con fornitori
+                        locali e il coordinamento delle diverse fasi della filiera
+                        ortofrutticola, dalla produzione alla commercializzazione.
+                    </p>
+                    <ul class="initiatives-list"> <!-- lista delle iniziative economiche e organizzative -->
+                        <li>Sostegno ai produttori associati</li>
+                        <li>Collaborazione con fornitori locali</li>
+                        <li>Coordinamento della filiera ortofrutticola</li>
+                    </ul>
+                </div> <!--chiusura della card sviluppo economico-->
+
+            </div> <!-- chiude cards-container -->
+
+        </section>
+
+        <!--Apertura dell'ultima sezione per il  download dei Bilanci di Sostenibilità-->
+        <section id="download" class="reports-section">
+
+            <h2>Bilanci di Sostenibilità disponibili</h2> <!--Titolo della sezione-->
+
+            <!--Testo descrittivo sui documenti disponibili-->
+            <p class="reports-intro">
+                Di seguito sono riportati i Bilanci di Sostenibilità resi disponibili
+                da APOT attraverso il proprio sito istituzionale. Ogni documento
+                consente di approfondire gli obiettivi, le iniziative e i risultati
+                raggiunti nei diversi periodi di rendicontazione.
+            </p>
+
+            <!--Contenitore dei pulsanti per il download dei report-->
+            <div class="reports-container">
+
+                <!--Collegamenti per scaricare il Bilancio di Sostenibilità 2016, 2020, 2023-->
+                <a href="report/Bilancio2016.pdf" download class="report-card">
+                    Bilancio 2016
+                </a>
+                <a href="report/Bilancio2020.pdf" download class="report-card">
+                    Bilancio 2020
+                </a>
+                <a href="report/Bilancio2023.pdf" download class="report-card">
+                    Bilancio 2023
+                </a>
+            </div> <!--chiusura contenitore dei pulsanti-->
+
+        </section> <!--chiusura dell'ultima sezione del download-->
+
+    </main> <!--chiusura del main-->
+
+    <!-- Piè pagina contenente le fonti e le informazioni sul progetto -->
+    <footer>
+        <h3>Fonti</h3> <!--Titolo della sezione dedicata alle fonti-->
+        <!-- Indicazione dell'organizzazione analizzata -->
+        <p>
+            APOT – Associazione Produttori Ortofrutticoli Trentini
+        </p>
+
+        <!-- Elenco sintetico dei documenti consultati -->
+        <p>
+            Fonti consultate:
+            Bilanci di Sostenibilità APOT 2016, 2020 e 2023.
+        </p>
+
+        <!--Linea di separazione grafica -->
+        <hr>
+
+        <!-- Informazione relativa al corso per cui è stato realizzato il progetto -->
+        <p class="footer-note">
+            Progetto realizzato per il Corso di Laurea in Informatica per le Imprese Digitali
+        </p>
+
+        <!-- Informazione relativa all'università -->
+        <p class="footer-note">
+            Università Telematica Pegaso
+        </p>
+        <p class="footer-note">
+            2026
+        </p>
+    </footer> <!-- Chiusura footer-->
+
+    <script src="script.js"></script>  <!--Collega il file JavaScript esterno utilizzato per il menu hamburger-->
+
+</body> <!-- Chiusura body - fine contenuti pagina-->
+</html> 

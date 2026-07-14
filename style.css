@@ -1,0 +1,391 @@
+html{
+    scroll-behavior:smooth; /* scroll morbido quando si utilizzano i collegamenti interni*/
+}
+* {
+    box-sizing: border-box; /*padding e bordi nel calcolo delle dimensioni di tutti gli elementi */
+}
+
+/*Impostazioni generali della pagina*/
+body {
+    /*carattere principale */
+    font-family: Arial, sans-serif;
+
+    /*colore di sfondo generale*/
+    background-color: #f5f5f5;
+
+    /*eliminazione margini e spazi interni predefiniti del browser */
+    margin: 0;
+    padding: 0;
+}
+
+/*Intestazione principale della pagina*/
+header {
+    /* Applichiamo l'immagine dei meleti come sfondo.
+       In più, aggiungiamo un gradient per la leggibilità del test sovrapposto sopra l'immagine.*/
+    background:
+        linear-gradient(rgba(7,68,10,0.65),
+                        rgba(7,68,10,0.65)),
+        url("immagini/mele.jpg");
+
+    background-size: cover; /*adattiamo l'immagine per coprire l'intera area dell'header */
+    background-position: center; /* manteniamo centrata l'immagine di sfondo */
+    color: white;  /*Impostiamo il testo in bianco */
+    text-align: center; /*allineamento al centro del contenuto */
+    padding: 80px 30px; /*spazio interno sopra, sotto e ai lati */
+}
+
+/* Stile generale applicato alle sezioni della pagina */
+section {
+    background-color: rgb(127, 160, 135); /* imposta lo sfondo verde delle sezioni */
+    margin: 20px; /*separa ogni sezione dagli altri elementi */
+    padding: 20px; /*crea spazio interno */
+    border-radius: 10px; /* angoli rotondi */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);  /*ombra */
+}
+
+/*Stile delle card dedicate alle attività sostenibili */
+.card {
+    background-color: #e7ebe2; /* imposta uno sfondo verde chiaro */
+    padding: 20px; /* Crea spazio interno */
+    border-radius: 10px; /* Arrotonda gli angoli */
+    margin-top: 15px; /* Separa la card dagli elementi superiori */
+    width: 45%;  /* Permette di disporre due card per riga */
+    min-height: 180px; /* Definisce un'altezza minima */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12); /* Aggiunge una leggera ombra */
+    transition: transform 0.2s ease; /* Rende fluido l'effetto di spostamento */
+}
+
+/*Regola dell'effetto applicato quando il puntatore passa sopra una card*/
+.card:hover {
+    transform: translateY(-5px); /*sposta leggermente la card verso l'alto */
+}
+
+/*Stile dei titoli presenti all'interno delle card*/
+.card h3 {
+    color: #09560d; /*Imposta il colore verde del titolo */
+    margin-top: 0; /* no spazio superiore predefinito */
+    font-size: 22px; /*dimensione del testo */
+}
+
+/*Stile generale dei titoli di secondo livello */
+h2 {
+    color: #0a590e;
+    font-size: 30px; /*dimensione del testo */
+    margin-bottom: 20px;  /*spazio sotto il titolo */
+    text-align: center; /*allineamento del titolo al centro */
+}
+
+/*Organizzazione delle card in una griglia */
+.cards-container {
+    display: flex; /* attiva il layout Flexbox */
+    flex-wrap: wrap; /*permette alle card di andare su più righe */
+    gap: 20px; /*imposta lo spazio tra le card */
+    margin-top: 20px;  /*crea spazio sopra il contenitore */
+    justify-content: center; /*centra le card orizzontalmente */
+}
+
+/*Allinea al centro il titolo della sezione delle card */
+.cards-title {
+    text-align: center;
+}
+
+/* Stile dei paragrafi presenti nelle sezioni testuali */
+.text-section p {
+    max-width: 950px;   /*Limita la larghezza dei testi */
+    margin: 0 auto 18px; /* Centralizzazioe del paragrafo e creazione spazio inferiore */
+    text-align: justify;  /*giustifica il testo */
+    line-height: 1.7;  /*Aumenta lo spazio tra le righe */
+}
+
+/* Personalizzazione della sezione dedicata al Bilancio di Sostenibilità */
+#bilancio {
+
+    /*Applica l'immagine sulla sostenibilità ambientale come sfondo.
+    Il gradiente verde semitrasparente migliora la leggibilità del testo sovrapposto sulla sezion */
+    background:
+        linear-gradient(
+            rgba(7,68,10,0.65),
+            rgba(7,68,10,0.65)
+        ),
+        url("immagini/sostenibilitaambientale.jpeg");
+
+    background-size: cover; /* Adattamento dell'immagine per coprire l'intera sezione */
+    background-position: center;   /* centralizzazione dell'immagine */
+    background-repeat: no-repeat; /*Impedisce la ripetizione dello sfondo */
+    color: white;   /*testo della sezione in bianco */
+    border: 2px solid rgba(255,255,255,0.15);   /* bordo chiaro e semitrasparente */
+}
+
+/*Imposta in bianco il titolo della sezione Bilancio */
+#bilancio h2 {
+    color: white;
+}
+
+/*Imposta uno sfondo specifico per la sezione delle attività sostenibili */
+.esg-section {
+    background-color: #dcebdc;
+}
+
+/*Barra di navigazione */
+.navbar {
+    /*Mantiene la navbar nel normale flusso della pagina.
+     Il valore z-index permette di visualizzarla sopra gli altri elementi.*/
+    position: relative;
+    z-index: 1000;
+    background-color: #f7faf7;
+    padding: 12px 20px; /*spazio interno */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);  /*aggiunta di una leggera ombra */
+}
+
+/* Contenitore interno della navbar */
+.nav-container {
+    display: flex; /*  logo, menu e pulsante hamburger sulla stessa riga */
+    justify-content: space-between; /* mette gli elementi alle estremità */
+    align-items: center; /*Allineamento verticale ddegli elementi */
+    max-width: 1100px; /* limita la larghezza massima */
+    margin: 0 auto; /* Centra il contenitore */
+}
+/* Logo nella navbar */
+.nav-logo {
+    width: 300px; /*larghezza*/
+}
+/* Elenco delle voci di menu */
+.nav-menu {
+    display: flex;  /*voci del menu messe orizzontalmente */
+    list-style: none; /*no punti nell'elenco */
+    gap: 30px; /*distanza tra le voci */
+    margin: 0; /*no margini e padding predefiniti */
+    padding: 0;
+}
+/* Effetto semplice al passaggio del mouse */
+.nav-menu a {
+    color: #1f3b5b; /* imposta il colore dei collegamenti */
+    text-decoration: none; /*elimina la sottolineatura */
+    font-weight: bold; /* evidenzia il testo */
+    font-size: 17px; /* definisce la dimensione del carattere */
+    padding: 10px 14px; /* aumenta l'area cliccabile */
+    border-radius: 6px; /* arrotonda gli angoli */
+    transition: all 0.3s ease; /* rende fluide le variazioni di stile */
+}
+
+/*Effetto applicato ai link della navbar al passaggio del mouse */
+.nav-menu a:hover {
+    background-color: #dcebdc; /* cambia il colore di sfondo */
+    color: #07440a; /* cambia il colore del testo */
+}
+
+/* Pulsante hamburger: nascosto su PC ma visibile su smartphone*/
+.hamburger {
+    display: none; /*nasconde il pulsante nella versione desktop */
+    background: none; /*rimuove lo sfondo predefinito */
+    border: none; /*rimuove il bordo predefinito */
+    cursor: pointer; /*mostra il cursore a forma di mano */
+    padding: 5px; /*crea spazio interno */
+}
+
+/*Le tre linee del menu hamburger */
+.hamburger span {
+    display: block; /* permette a ogni linea di occupare un blocco separato */
+    width: 26px; /* definisce la larghezza delle linee */
+    height: 3px; /* definisce l'altezza delle linee */
+    background-color: #1f3b5b; /* imposta il colore delle linee */
+    margin: 5px 0; /* separa verticalmente le linee */
+}
+
+/* Informazioni sintetiche su APOT */
+.info-section {
+    display: flex; /* dispone le schede tramite Flexbox */
+    justify-content: center; /* centra le schede */
+    gap: 20px; /* imposta lo spazio tra le schede */
+    flex-wrap: wrap; /* permette alle schede di andare su più righe */
+    background: none; /* rimuove lo sfondo ereditato dalle sezioni */
+    box-shadow: none; /* rimuove l'ombra ereditata */
+    margin: 20px auto; /* centra la sezione e crea spazio verticale */
+    max-width: 1000px; /* limita la larghezza */
+}
+
+/* Singola scheda contenente informazioni sintetiche */
+.info-card {
+    background-color: white; /* imposta uno sfondo bianco */
+    width: 250px; /* definisce la larghezza */
+    padding: 20px; /* crea spazio interno */
+    text-align: center; /* allinea il testo al centro */
+    border-radius: 10px; /* arrotonda gli angoli */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10); /* aggiunge una leggera ombra */
+}
+
+/*Titoli delle schede informative */
+.info-card h3 {
+    color: #07440a; /* imposta il colore verde */
+    margin-top: 0; /* elimina il margine superiore */
+    margin-bottom: 10px; /* crea spazio sotto il titolo */
+}
+
+/*Paragrafi delle schede informative */
+.info-card p {
+    margin: 0; /* elimina i margini predefiniti */
+}
+
+/* Sezione dedicata ai valori di APOT */
+.values-section {
+    background-color: #edf4ed; /* imposta uno sfondo verde molto chiaro */
+}
+
+/*Contenitore delle card dedicate ai valori */
+.values-container {
+    display: flex; /* attiva il layout Flexbox */
+    justify-content: center; /* centra le card */
+    gap: 20px; /* imposta lo spazio tra gli elementi */
+    flex-wrap: wrap; /* permette alle card di andare su più righe */
+}
+
+/*Stile delle singole card della sezione valori */
+.value-card {
+    background-color: white; /* imposta uno sfondo bianco */
+    width: 28%; /* permette di disporre tre card sulla stessa riga */
+    min-width: 220px; /* impedisce alle card di diventare troppo strette */
+    padding: 20px; /* crea spazio interno */
+    border-radius: 10px; /* arrotonda gli angoli */
+    text-align: center; /* allinea il testo al centro */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10); /* aggiunge una leggera ombra */
+}
+
+/*Titoli delle card dedicate ai valori */
+.value-card h3 {
+    color: #07440a; /* imposta il colore verde */
+    margin-top: 0; /* elimina il margine superiore predefinito */
+}
+
+/*Archivio report */
+.reports-section {
+    background-color: #f1f5f1; /* imposta uno sfondo chiaro*/
+}
+
+/* Testo introduttivo della sezione dei report */
+.reports-intro {
+    text-align: center; /* allinea il testo al centro */
+    max-width: 700px; /* limita la larghezza */
+    margin: 0 auto 25px; /* centra il testo e crea spazio inferiore */
+}
+
+/* Contenitore dei collegamenti ai report */
+.reports-container {
+    display: flex; /*attiva il layout Flexbox */
+    flex-wrap: wrap; /*consente ai collegamenti di andare su più righe*/
+    justify-content: center; /* centra i collegamenti */
+    gap: 15px; /* imposta lo spazio tra i pulsanti */
+}
+
+/* Collegamenti grafici ai Bilanci di Sostenibilità */
+.report-card {
+    background-color: #07440a; /*impostazione dello sfondo verde*/
+    color: white; /*testo in bianco */
+    text-decoration: none; /*elimina la sottolineatura */
+    padding: 14px 22px; /*spazio interno*/
+    border-radius: 8px; /*arrotondamento degli angoli*/
+    min-width: 140px; /*larghezza minima */
+    text-align: center; /*testo centrato*/
+    transition: background-color 0.3s ease; /*rende fluido il cambio del colore */
+}
+
+/* Effetto hover sui collegamenti ai report */
+.report-card:hover {
+    background-color: #0b5f10; /* rende lo sfondo leggermente più chiaro */
+}
+
+/* Versione per smartphone */
+@media (max-width: 768px) {
+
+    /* Le schede informative occupano tutta la larghezza */
+    .info-card {
+        width: 100%; /*estende le schede informative a tutta la larghezza */
+    }
+    /* Le card dei valori occupano tutta la larghezza */
+    .value-card {
+        width: 100%; /* estende le card dei valori a tutta la larghezza */
+    }
+    /* Le card ESG vengono disposte una sotto l'altra */
+    .card {
+        width: 100%; /*estende le card ESG a tutta la larghezza */
+    }
+    /* Menu di navigazione nella versione mobile */
+    .nav-menu {
+        display: none; /* nasconde inizialmente il menu */
+        flex-direction: column; /* dispone verticalmente le voci */
+        position: absolute; /* posiziona il menu rispetto alla navbar */
+        top: 100%; /* colloca il menu sotto la navbar */
+        left: 0; /* allinea il menu al margine sinistro */
+        width: 100%; /*estende il menu per tutta la larghezza */
+        background-color: #f7faf7; /* imposta lo stesso sfondo della navbar */
+        text-align: center; /* centra le voci */
+        padding: 20px 0; /* crea spazio interno verticale */
+    }
+    /* Mostra il menu quando JavaScript aggiunge la classe active */
+    .nav-menu.active {
+        display: flex; /*rende visibile il menu */
+    }
+
+    /* Mostra il pulsante hamburger nella versione mobile */
+    .hamburger {
+        display: block; /*rende visibile il pulsante */
+    }
+}
+
+/* Piè di pagina del sito*/
+footer {
+    background-color: #07440a; /* imposta lo sfondo verde scuro*/
+    color: white; /*imposta il testo in bianco */
+    text-align: center; /* llinea i contenuti al centro */
+    padding: 35px 20px; /* crea spazio interno */
+    margin-top: 40px; /*separa il footer dal contenuto superiore */
+}
+
+/*Titolo presente nel footer*/
+footer h3 {
+    margin-top: 0; /* elimina lo spazio superiore */
+    margin-bottom: 20px; /* crea spazio sotto il titolo */
+}
+
+/*Paragrafi presenti nel footer */
+footer p {
+    margin: 8px 0; /*spazio verticale tra i paragrafi */
+}
+
+/* Linea separatrice presente nel footer */
+footer hr {
+    width: 300px; /*definisce la larghezza della linea */
+    margin: 25px auto; /* centra la linea e crea spazio verticale */
+    border: none; /* elimina il bordo standard */
+    border-top: 1px solid rgba(255,255,255,0.3); /* crea una linea superiore bianca semitrasparente */
+}
+
+/*Note informative presenti nella parte finale del footer */
+.footer-note {
+    font-size: 14px; /* diminuisce la dimensione del testo */
+    opacity: 0.9; /*rende il testo leggermente meno evidente */
+}
+
+/*Aumenta lo spazio sotto i titoli delle sezioni testuali */
+.text-section h2 {
+    margin-bottom: 30px; /*aumenta lo spazio sotto il titolo */
+}
+
+/*Elenchi delle iniziative presenti nelle card ESG */
+.initiatives-list {
+    margin-top: 20px; /*separazione dell'elenco dal paragrafo precedente*/
+    padding-left: 22px; /*spazio tra i punti elenco */
+    text-align: left; /* allineamento il contenuto a sinistra */
+}
+
+/*Singole voci degli elenchi delle iniziative */
+.initiatives-list li {
+    margin-bottom: 8px; /*spazio tra una voce e la successiva */
+    line-height: 1.5; /*miglioramento della leggibilità delle righe */
+    color: #3f3f3f; 
+}
+
+/*Personalizzazione della sezione dedicata alla descrizione di APOT */
+#chi-siamo {
+    background-color: #edf5ed; /*sfondo verde molto chiaro */
+    border-left: 6px solid #07440a; /* bordo verde sul lato sinistro */
+}
